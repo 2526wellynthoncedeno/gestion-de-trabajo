@@ -1,0 +1,325 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+/* Encabezado */
+
+.header {
+    background-color: #172554;
+    color: white;
+    height: 65px;
+    padding: 0 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.usuario {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.rol {
+    background-color: #334e85;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    text-transform: capitalize;
+}
+
+/* Estructura principal */
+
+.contenedor {
+    display: flex;
+    min-height: calc(100vh - 65px);
+}
+
+/* Menú lateral */
+
+.sidebar {
+    width: 230px;
+    flex-shrink: 0;
+    background-color: #1e293b;
+    padding: 20px 12px;
+}
+
+.sidebar a {
+    display: block;
+    color: #e2e8f0;
+    text-decoration: none;
+    padding: 13px 15px;
+    margin-bottom: 5px;
+    border-radius: 6px;
+}
+
+.sidebar a:hover {
+    background-color: #334155;
+}
+
+.sidebar .logout {
+    color: #fca5a5;
+    margin-top: 30px;
+}
+
+/* Contenido principal */
+
+.contenido {
+    flex: 1;
+    min-width: 0;
+    padding: 30px;
+}
+
+h1 {
+    margin-top: 0;
+}
+
+.tarjeta {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 20px;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background-color: #1d4ed8;
+}
+
+.error {
+    color: #b91c1c;
+    background-color: #fee2e2;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+
+/* Formularios */
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+form input,
+form textarea,
+form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    outline: 2px solid #93c5fd;
+    border-color: #2563eb;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+/* Botones adicionales */
+
+.secundario {
+    background-color: #64748b;
+}
+
+.secundario:hover {
+    background-color: #475569;
+}
+
+.peligro {
+    background-color: #dc2626;
+}
+
+.peligro:hover {
+    background-color: #b91c1c;
+}
+
+/* Listado de proyectos */
+
+.titulo-pagina {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.titulo-pagina h1 {
+    margin: 0;
+}
+
+.grid-proyectos {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(250px, 1fr)
+    );
+    gap: 20px;
+}
+
+.proyecto {
+    border-top: 4px solid #2563eb;
+    margin-bottom: 0;
+    overflow-wrap: anywhere;
+}
+
+.proyecto h2 {
+    margin-top: 0;
+}
+
+.texto-secundario {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* Tablas de datos */
+
+.tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.tabla th {
+    background-color: #f1f5f9;
+    color: #334155;
+    font-weight: bold;
+    padding: 15px;
+}
+
+.tabla td {
+    padding: 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.tabla tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+.tabla form {
+    margin: 0;
+}
+
+.tabla .boton {
+    padding: 8px 12px;
+    font-size: 13px;
+}
+
+/* Filtros de tareas */
+
+.filtros {
+    margin-top: 20px;
+}
+
+.form-filtros {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.form-filtros div {
+    flex: 1;
+    min-width: 180px;
+}
+
+.form-filtros input,
+.form-filtros select {
+    margin-bottom: 0;
+}
+
+/* Etiquetas */
+
+.etiqueta {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Prioridades */
+
+.prioridad-baja {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.prioridad-media {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.prioridad-alta {
+    background-color: #ffedd5;
+    color: #c2410c;
+}
+
+.prioridad-urgente {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+/* Estados */
+
+.estado-pendiente {
+    background-color: #e2e8f0;
+    color: #475569;
+}
+
+.estado-en_progreso {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+
+.estado-completada {
+    background-color: #dcfce7;
+    color: #166534;
+}
